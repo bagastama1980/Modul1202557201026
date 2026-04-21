@@ -49,6 +49,15 @@ public class Modul1202557201026 {
         int target = Integer.parseInt(cariNilai);
         String letakIndeks = "";
         int ditemukan = 0;
+        
+        for (int i = 0; i < data.length; i++) {
+            for (int j = 0; j < data[i].length; j++) {
+                if (data[i][j] == target) {
+                    letakIndeks += i + "," + j + "  ";
+                    ditemukan++;
+                }
+            }
+        }
     }
     
 }
