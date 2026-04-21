@@ -26,6 +26,18 @@ public class Modul1202557201026 {
             }
             System.out.print("\n");
         }
+        int totalSemuaElemen = 0;
+        int jumlahElemen = 0;
+        int totalIndeksGanjilAwal = 0;
+        for (int i = 0; i < data.length; i++) {
+            for (int j = 0; j < data[i].length; j++) {
+                totalSemuaElemen += data[i][j];
+                jumlahElemen++;
+                if (j % 2 != 0) {
+                    totalIndeksGanjilAwal += data[i][j];
+                }
+            }
+        }
     }
     
 }
