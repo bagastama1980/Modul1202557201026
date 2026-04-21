@@ -81,6 +81,18 @@ public class Modul1202557201026 {
             }
             System.out.print("\n");
         }
+         int totalBaru = 0;
+        int jumlahBaru = 0;
+        int totalGanjilBaru = 0;
+        for (int i = 0; i < data.length; i++) {
+            for (int j = 0; j < data[i].length; j++) {
+                totalBaru += data[i][j];
+                jumlahBaru++;
+                if (j % 2 != 0) {
+                    totalGanjilBaru += data[i][j];
+                }
+            }
+        }
     }
     
 }
