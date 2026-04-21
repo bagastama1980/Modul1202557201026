@@ -74,6 +74,13 @@ public class Modul1202557201026 {
         } else {
             JOptionPane.showMessageDialog(null, "ANGKA TIDAK ADA");
         }
+        System.out.println("\n\n===Arrat Baru Setelah Diubah===");
+        for (int i = 0; i < data.length; i++) {
+            for (int j = 0; j < data[i].length; j++) {
+                System.out.print(data[i][j] + " ");
+            }
+            System.out.print("\n");
+        }
     }
     
 }
