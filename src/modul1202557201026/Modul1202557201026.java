@@ -4,6 +4,8 @@
  */
 package modul1202557201026;
 
+import javax.swing.JOptionPane;
+
 /**
  *
  * @author user
@@ -42,6 +44,11 @@ public class Modul1202557201026 {
         System.out.println("Jumlah Elemen: " + jumlahElemen);
         System.out.println("Rata-Rata: " + ((double) totalSemuaElemen / jumlahElemen));
         System.out.println("Total Elemen Indeks Kolom Ganjil : " + totalIndeksGanjilAwal);
+        
+        String cariNilai = JOptionPane.showInputDialog("Input Nilai Yang Dicari:");
+        int target = Integer.parseInt(cariNilai);
+        String letakIndeks = "";
+        int ditemukan = 0;
     }
     
 }
