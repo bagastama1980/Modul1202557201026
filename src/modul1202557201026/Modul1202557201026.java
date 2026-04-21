@@ -93,6 +93,10 @@ public class Modul1202557201026 {
                 }
             }
         }
+        System.out.println("Total Semua Elemen : " + totalBaru);
+        System.out.println("Jumlah Elemen : " + jumlahBaru);
+        System.out.println("Rata-Rata : " + ((double) totalBaru / jumlahBaru));
+        System.out.println("Total Elemen Indeks Kolom Ganjil : " + totalGanjilBaru);
     }
     
 }
