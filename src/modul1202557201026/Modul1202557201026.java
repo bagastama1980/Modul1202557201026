@@ -58,6 +58,22 @@ public class Modul1202557201026 {
                 }
             }
         }
+        if (ditemukan > 0) {
+            JOptionPane.showMessageDialog(null, "Angka " + target + " Ditemukan Pada " + ditemukan + " Index\n\t" + letakIndeks);
+            
+            String inBaru = JOptionPane.showInputDialog("Input Angka Ganti " + target + ":");
+            int nBaru = Integer.parseInt(inBaru);
+
+            for (int i = 0; i < data.length; i++) {
+                for (int j = 0; j < data[i].length; j++) {
+                    if (data[i][j] == target) {
+                        data[i][j] = nBaru;
+                    }
+                }
+            }
+        } else {
+            JOptionPane.showMessageDialog(null, "ANGKA TIDAK ADA");
+        }
     }
     
 }
